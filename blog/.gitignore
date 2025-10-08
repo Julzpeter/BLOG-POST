@@ -1,0 +1,52 @@
+# Python
+*.pyc
+*~
+__pycache__
+
+# Env
+.env
+myvenv/
+venv/
+
+# Database
+db.sqlite3
+
+# Static folder at project root
+/static/
+
+# Django (ADDED)
+*.log
+local_settings.py
+/media/
+/staticfiles/
+
+# PyCharm (ADDED)
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea/caches/
+.idea/modules.xml
+.idea/workspace.xml
+
+# macOS
+..*
+.DS_Store
+.fseventsd
+.SpotLight-V100
+
+# Windows
+Thumbs.db*
+ehthumbs*.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Visual Studio
+.vscode/
+.history/
+*.code-workspace
+
+# Coverage reports (ADDED)
+htmlcov/
+.coverage
+.coverage.*
